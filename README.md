@@ -15,19 +15,36 @@
 
 ## التثبيت
 
+السكيل مجانية، ولا تحتاج إلى أي مفتاح API.
+
+### الطريقة الأولى: دع Claude يثبّتها (الأسهل، ولا تحتاج إلى Git)
+
 الصق النص الآتي في Claude Code:
 
 </div>
 
 ```
-https://github.com/AcademyForPeople/replica-arabic
-
-install skill
+ثبّت المهارات الموجودة في هذا الرابط: https://github.com/AcademyForPeople/replica-arabic
+انسخ مجلدات replica- كلها إلى مجلد .claude/skills داخل مجلد المستخدم.
+إن لم يكن Git مثبتًا فنزّل المستودع بصيغة ZIP.
 ```
 
 <div dir="rtl">
 
-أو ثبّتها بوصفها إضافة (plugin):
+ثم أغلق Claude Code وافتحه من جديد، واكتب `/replica-recon` للبدء.
+
+### الطريقة الثانية: التثبيت اليدوي
+
+1. اضغط زر **Code** الأخضر في أعلى هذه الصفحة، ثم **Download ZIP**.
+2. فك ضغط الملف.
+3. انسخ المجلدات الأحد عشر التي يبدأ اسمها بـ `replica-` إلى المجلد الآتي، وأنشئه إن لم يكن موجودًا:
+   - في Windows: `%USERPROFILE%\.claude\skills`
+   - في Mac وLinux: `~/.claude/skills`
+4. أغلق Claude Code وافتحه من جديد.
+
+### الطريقة الثالثة: إضافة (plugin)
+
+تحتاج هذه الطريقة إلى تثبيت [Git](https://git-scm.com/downloads) أولًا. أرسل كل أمر على حدة:
 
 </div>
 
