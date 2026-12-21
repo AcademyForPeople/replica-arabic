@@ -1,0 +1,24 @@
+{
+  "name": "replica-arabic",
+  "description": "Arabic edition of the Replica skill: eleven free Claude skills that analyse an app and help you build your own version. Based on replica-skill by Jake Schincariol. MIT.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Academy for People",
+    "url": "https://www.academyforpeople.com/"
+  },
+  "homepage": "https://github.com/AcademyForPeople/replica-arabic",
+  "repository": "https://github.com/AcademyForPeople/replica-arabic",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "app-clone",
+    "reverse-engineering",
+    "saas",
+    "indie-hacker",
+    "product",
+    "arabic",
+    "rtl"
+  ],
+  "skills": "./"
+}
