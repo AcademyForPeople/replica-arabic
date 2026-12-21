@@ -99,4 +99,4 @@
 
 ## English
 
-Arabic edition of [replica-skill](https://github.com/Jakeschincariol/replica-skill) by Jake Schincariol, maintained by Academy for People. It adds Arabic triggers, replies in Modern Standard Arabic, right-to-left guidance and this README. The method and the Python tools are unchanged from the original, which holds the full English documentation. MIT licensed.
+Arabic edition of [replica-skill](https://github.com/Jakeschincariol/replica-skill) by Jake Schincariol, maintained by Academy for People. It adds Arabic triggers, replies in Modern Standard Arabic, right-to-left guidance and this README. The method is unchanged from the original, which holds the full English documentation. The Python tools are the original ones, with one fix so they can print Arabic on Windows. MIT licensed.

@@ -453,4 +453,9 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    # Arabic edition: Windows consoles default to a legacy code page that
+    # cannot print Arabic, so always write UTF-8.
+    for _stream in (sys.stdout, sys.stderr):
+        if hasattr(_stream, "reconfigure"):
+            _stream.reconfigure(encoding="utf-8")
     sys.exit(main())
